@@ -1,4 +1,4 @@
-#git clone 
+#git clone https://github.com/Majdawad88/camera-gui-serial.git
 import tkinter as tk
 from tkinter import Button, Frame, scrolledtext
 import cv2
